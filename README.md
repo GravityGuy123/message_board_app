@@ -176,7 +176,6 @@ python manage.py test
 
 If you'd like, I can:
 
-- Add a `requirements.txt` created from the current environment.
 - Add example tests covering the `posts` model and home view.
 - Add a simple `README` section showing screenshots or HTML snippets.
 
